@@ -36,6 +36,6 @@ Metodik för systemutveckling: SCRUM. Veckoplanering i form av sprint backlogs o
 |M1 |Färdigställa vision.|Klart|2 april 2017|
 |M2 |Färdigställa product backlog, risklista och testspecifikation. Sätta app i produktion.|Klart|16 april 2017|
 |M3 |Funktionella högprio krav ska vara implementerade. Påbörja och genomför automatiserad testning av applikationen.|Klart|30 april 2017|
-|M4 |Samtliga krav i product backlog ska vara implementerade. Påbörja och genomför manuell testning av applikationen.|Påbörjad|21 maj 2017|
-|M5 |Fixa buggar. Leverans av applikationen.|Påbörjad|28 maj 2017|
-|M6 |Färdigställa projektet med tillhörande dokumentation. Demonstrationsfilm. Post mortem.|-|2 juni 2017|
+|M4 |Samtliga krav i product backlog ska vara implementerade. Påbörja och genomför manuell testning av applikationen.|Klart|21 maj 2017|
+|M5 |Fixa buggar. Leverans av applikationen.|Klart|28 maj 2017|
+|M6 |Färdigställa projektet med tillhörande dokumentation. Demonstrationsfilm. Post mortem.|Klart|2 juni 2017|
