@@ -1,6 +1,6 @@
 ##  Life²
 Här återfinns dokumentationen för webbappen [Life²](https://207.154.220.135/).  
-**OBS! Inte längre tillgänglig på grund av serverkostnader.**  
+**OBS! Inte längre tillgänglig på grund av serverkostnader. Se [demonstrationsfilm](https://youtu.be/ToD0Cl8easE) istället.**  
 Applikationen är tillgänglig via länken ovan och körs över HTTPS. Eftersom att jag använder mig av self signed certificates genereras det en varning som ni måste ta ställning till för att kunna fortsätta in på applikationen.
 
 ## Vision
