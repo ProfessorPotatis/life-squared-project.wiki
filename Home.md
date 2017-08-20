@@ -25,7 +25,7 @@ Applikationen är tillgänglig via länken ovan och körs över HTTPS. Eftersom 
 [Testrapport](Testrapport)
 
 ## Källkod
-[Källkod](https://github.com/1dv430/sk222uf-project)
+[Källkod](https://github.com/ProfessorPotatis/life-squared-project)
 
 ## Körbar version
 [Liveversion](https://207.154.220.135/)  
