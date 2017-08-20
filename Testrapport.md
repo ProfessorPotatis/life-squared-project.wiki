@@ -1,4 +1,4 @@
-Här redovisas resultatet av de manuella och automatiserade testerna. De manuella testerna finns närmare beskrivna i [testspecifikationen](Testspecifikation) under rubriken "Manuell testning". De automatiserade testerna finns beskrivna i [testspecifikationen](Testspecifikation) under rubriken "Automatiserad testning" och dokumenteras med [testkoden](https://github.com/1dv430/sk222uf-project/tree/master/test).
+Här redovisas resultatet av de manuella och automatiserade testerna. De manuella testerna finns närmare beskrivna i [testspecifikationen](Testspecifikation) under rubriken "Manuell testning". De automatiserade testerna finns beskrivna i [testspecifikationen](Testspecifikation) under rubriken "Automatiserad testning" och dokumenteras med [testkoden](https://github.com/ProfessorPotatis/life-squared-project/tree/master/test).
 
 ## Manuell testning
 ### 5 maj, klockan 14.40
@@ -199,13 +199,13 @@ De automatiserade testerna dokumenteras med hjälp av [testkoden](https://github
 **OBS!** För att de automatiserade testerna ska fungera måste csrf kommenteras ut ur källkoden i router.js och respektive .hbs-fil.
 
 ### Test coverage 13 april, klockan 16.04
-![Test coverage 13 april](https://github.com/1dv430/sk222uf-project/blob/master/_images/13-april-16.04.png?raw=true)
+![Test coverage 13 april](https://github.com/ProfessorPotatis/life-squared-project/blob/master/_images/13-april-16.04.png?raw=true)
 
 ### Test coverage 17 april, klockan 16.23
-![Test coverage 17 april](https://github.com/1dv430/sk222uf-project/blob/master/_images/17-april-16.23.png?raw=true)
+![Test coverage 17 april](https://github.com/ProfessorPotatis/life-squared-project/blob/master/_images/17-april-16.23.png?raw=true)
 
 ### Test coverage 27 april, klockan 10.26
-![Test coverage 27 april](https://github.com/1dv430/sk222uf-project/blob/master/_images/27-april-10.26.png?raw=true)
+![Test coverage 27 april](https://github.com/ProfessorPotatis/life-squared-project/blob/master/_images/27-april-10.26.png?raw=true)
 
 ### Test coverage 5 maj, klockan 12.33
-![Test coverage 5 maj](https://github.com/1dv430/sk222uf-project/blob/master/_images/5-maj-12.33.png?raw=true)
+![Test coverage 5 maj](https://github.com/ProfessorPotatis/life-squared-project/blob/master/_images/5-maj-12.33.png?raw=true)
