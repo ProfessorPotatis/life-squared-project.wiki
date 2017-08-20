@@ -194,7 +194,7 @@ Samtliga testmiljöer.
 
 
 ## Automatiserad testning
-De automatiserade testerna dokumenteras med hjälp av [testkoden](https://github.com/1dv430/sk222uf-project/tree/master/test). Nedanstående bilder visar hur test coverage har sett ut från när de första testerna kördes till då de sista automatiserade testerna kördes.
+De automatiserade testerna dokumenteras med hjälp av [testkoden](https://github.com/ProfessorPotatis/life-squared-project/tree/master/test). Nedanstående bilder visar hur test coverage har sett ut från när de första testerna kördes till då de sista automatiserade testerna kördes.
 
 **OBS!** För att de automatiserade testerna ska fungera måste csrf kommenteras ut ur källkoden i router.js och respektive .hbs-fil.
 
